@@ -1,2 +1,2 @@
 # lista-de-tarefas
-proejto de aula senac
+projeto de aula senac
